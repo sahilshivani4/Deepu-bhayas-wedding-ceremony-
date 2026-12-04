@@ -1,1 +1,467 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepak Kumar Soni | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f8f3e9;
+    color: #59452f;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+#opening {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    background:
+      radial-gradient(circle, #fffdf8, #eee1c9);
+}
+
+.open-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 55px 25px;
+    border: 1px solid #c5a46d;
+    outline: 5px double #c5a46d;
+    outline-offset: 8px;
+    background: rgba(255,255,255,.55);
+}
+
+.small-heading {
+    letter-spacing: 5px;
+    font-size: 11px;
+    color: #a17d46;
+}
+
+.open-card h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 12vw, 75px);
+    font-weight: 400;
+    margin: 25px 0;
+    color: #9b7744;
+}
+
+.open-card p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    line-height: 2;
+}
+
+.open-btn {
+    margin-top: 35px;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: 2px solid #b8955c;
+    background: linear-gradient(145deg,#fffaf0,#dfc79e);
+    color: #76582e;
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 19px;
+    cursor: pointer;
+    box-shadow: 0 5px 25px #b99c7044;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.07); }
+}
+
+#invitation {
+    display: none;
+    animation: reveal 1.5s ease;
+}
+
+@keyframes reveal {
+    from {opacity:0; transform:translateY(25px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+.hero {
+    min-height: 100vh;
+    padding: 75px 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#f8f3e9dd,#f8f3e9ee),
+    radial-gradient(circle,#fff,#dfc79e);
+}
+
+.main-card {
+    max-width: 750px;
+    width: 100%;
+    padding: 55px 25px;
+    border: 1px solid #c3a16b;
+    outline: 5px double #c3a16b;
+    outline-offset: 8px;
+    background: #fffdf8;
+    position: relative;
+}
+
+.ornament {
+    color: #b18b50;
+    font-size: 30px;
+    margin: 15px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #a17d46;
+    margin: 15px 0;
+}
+
+.script {
+    font-family: 'Great Vibes',cursive;
+    font-size: clamp(40px,9vw,65px);
+    color: #a17d46;
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.groom {
+    font-family: 'Cormorant Garamond',serif;
+    font-size: clamp(38px,8vw,62px);
+    font-weight: 600;
+    color: #75562f;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 2.2;
+    color: #77654d;
+    margin: 15px auto;
+    max-width: 520px;
+}
+
+.gold-line {
+    width: 100px;
+    height: 1px;
+    background: #b8955c;
+    margin: 25px auto;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    margin: 35px 0;
+}
+
+.detail {
+    padding: 18px 5px;
+    border-top: 1px solid #d4bd95;
+    border-bottom: 1px solid #d4bd95;
+}
+
+.detail h3 {
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 22px;
+    color: #997442;
+    margin-bottom: 8px;
+}
+
+.detail p {
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.venue {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f8f1e4;
+}
+
+.venue h2 {
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 30px;
+    color: #997442;
+    margin: 10px;
+}
+
+.venue p {
+    font-size: 13px;
+}
+
+.map-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    margin-top: 18px;
+    border: 1px solid #b8955c;
+    color: #80613a;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.map-btn:hover {
+    background: #b8955c;
+    color: white;
+}
+
+.family {
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 26px;
+    margin-top: 35px;
+    color: #987443;
+}
+
+.footer {
+    text-align: center;
+    padding: 35px 15px;
+    font-family: 'Cormorant Garamond',serif;
+    color: #987443;
+    font-size: 20px;
+}
+
+.petals {
+    position: fixed;
+    top: -20px;
+    color: #c6a36c;
+    opacity: .55;
+    pointer-events: none;
+    z-index: 5;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:500px) {
+    .details { grid-template-columns: 1fr; }
+    .detail { padding: 12px; }
+    .main-card { padding: 40px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING PAGE -->
+
+<section id="opening">
+    <div class="open-card">
+        <div class="small-heading">A BEAUTIFUL CELEBRATION</div>
+
+        <div class="ornament">✦ ❦ ✦</div>
+
+        <h1>Wedding Invitation</h1>
+
+        <p>YOU ARE CORDIALLY INVITED</p>
+
+        <div class="gold-line"></div>
+
+        <p>DEEPAK KUMAR SONI</p>
+
+        <button class="open-btn" onclick="openInvitation()">
+            Open<br>Invitation
+        </button>
+
+        <p style="margin-top:25px;color:#a17d46;">
+            With Love & Blessings
+        </p>
+    </div>
+</section>
+
+<!-- INVITATION PAGE -->
+
+<section id="invitation">
+
+    <div class="hero">
+        <div class="main-card">
+
+            <div class="ornament">❦ ✦ ❦</div>
+
+            <p class="eyebrow">WITH THE BLESSINGS OF THE ALMIGHTY</p>
+
+            <h1 class="script">Wedding Celebration</h1>
+
+            <p class="description">
+                Together with their family, we joyfully invite you
+                to celebrate this special occasion and bless the
+                beginning of a beautiful new journey.
+            </p>
+
+            <div class="gold-line"></div>
+
+            <p class="eyebrow">THE GROOM</p>
+
+            <h2 class="groom">Deepak Kumar Soni</h2>
+
+            <p class="description">
+                Son of<br>
+                <strong>Seth Ramesh Kumar Soni</strong>
+            </p>
+
+            <div class="ornament">✦ ❦ ✦</div>
+
+            <h2 class="script">The Barat Ceremony</h2>
+
+            <p class="description">
+                Your gracious presence and blessings will make
+                this celebration even more memorable.
+            </p>
+
+            <div class="details">
+
+                <div class="detail">
+                    <h3>Friday</h3>
+                    <p>DAY</p>
+                </div>
+
+                <div class="detail">
+                    <h3>11 December</h3>
+                    <p>2026</p>
+                </div>
+
+                <div class="detail">
+                    <h3>8 PM – 12 AM</h3>
+                    <p>TIME</p>
+                </div>
+
+            </div>
+
+            <div class="venue">
+                <p class="eyebrow">VENUE</p>
+                <h2>Thar Palace</h2>
+                <p>Mithi</p>
+            </div>
+
+            <div class="gold-line"></div>
+
+            <h2 class="script">Your Presence Is Our Gift</h2>
+
+            <p class="description">
+                We look forward to celebrating this wonderful
+                occasion with you.
+            </p>
+
+            <p class="family">Hirani's Family</p>
+
+            <div class="ornament">❦ ✦ ❦</div>
+
+            <p class="eyebrow">
+                WITH LOVE, JOY & BEST WISHES
+            </p>
+
+        </div>
+    </div>
+
+    <!-- MAP SECTION -->
+
+    <div class="hero" style="min-height:auto;padding:40px 20px;">
+        <div class="main-card">
+
+            <h2 class="script">Find the Route</h2>
+
+            <p class="description">
+                View the route from Mithi towards Mirpurkhas.
+            </p>
+
+            <a class="map-btn"
+               href="https://www.google.com/maps/dir/?api=1&origin=Malani+PSO+Mithi+Sindh+Pakistan&destination=Mirpur+Khas+Sindh+Pakistan"
+               target="_blank">
+                VIEW BARAT ROUTE
+            </a>
+
+            <div class="gold-line"></div>
+
+            <a class="map-btn"
+               href="https://www.google.com/maps/search/?api=1&query=Malani+PSO+Mithi+Sindh+Pakistan"
+               target="_blank">
+                OPEN MAP LOCATION
+            </a>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        Made With Love ♡
+        <p style="font-family:Montserrat;font-size:10px;margin-top:10px;">
+            DEEPAK KUMAR SONI · 2026
+        </p>
+    </div>
+
+</section>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="weddingMusic" loop preload="auto">
+    <source src="natu'ssong.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function openInvitation() {
+
+    document.getElementById("opening").style.display = "none";
+
+    document.getElementById("invitation").style.display = "block";
+
+    const music = document.getElementById("weddingMusic");
+
+    music.play().catch(() => {
+        console.log("Music playback could not start.");
+    });
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+    startPetals();
+}
+
+function startPetals() {
+
+    setInterval(() => {
+
+        const petal = document.createElement("div");
+
+        petal.className = "petals";
+
+        petal.innerHTML = "✦";
+
+        petal.style.left = Math.random() * 100 + "vw";
+
+        petal.style.fontSize = (10 + Math.random() * 15) + "px";
+
+        petal.style.animationDuration = (5 + Math.random() * 6) + "s";
+
+        document.body.appendChild(petal);
+
+        setTimeout(() => {
+            petal.remove();
+        }, 11000);
+
+    }, 500);
+}
+
+</script>
+
+</body>
+</html>
+
